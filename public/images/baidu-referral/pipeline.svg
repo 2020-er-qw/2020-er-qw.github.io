@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="1200" height="400" fill="#0f1c33"/>
+  <text x="600" y="50" text-anchor="middle" fill="#e8eef7" font-size="24" font-weight="700">百度网盘拉新系统：一条从热词到上传的全自动流水线</text>
+  <text x="600" y="78" text-anchor="middle" fill="#7d93b8" font-size="14">start.bat 窗口开着，后端每 20 秒检查一次定时，命中就跑</text>
+
+  <!-- 5 steps -->
+  <g>
+    <rect x="30" y="130" width="204" height="110" rx="12" fill="#1b2d4f" stroke="#31496f"/>
+    <text x="132" y="170" text-anchor="middle" fill="#e8eef7" font-size="17" font-weight="600">① 挖词</text>
+    <text x="132" y="198" text-anchor="middle" fill="#7d93b8" font-size="12">实时热榜 + 79 组种子</text>
+    <text x="132" y="218" text-anchor="middle" fill="#7d93b8" font-size="12">联想 → 清洗出真剧名</text>
+
+    <line x1="234" y1="185" x2="264" y2="185" stroke="#3d5a8a" stroke-width="2"/>
+    <polygon points="264,179 276,185 264,191" fill="#3d5a8a"/>
+
+    <rect x="276" y="130" width="204" height="110" rx="12" fill="#1b2d4f" stroke="#31496f"/>
+    <text x="378" y="170" text-anchor="middle" fill="#e8eef7" font-size="17" font-weight="600">② 采集</text>
+    <text x="378" y="198" text-anchor="middle" fill="#7d93b8" font-size="12">云搜抓百度网盘直链</text>
+    <text x="378" y="218" text-anchor="middle" fill="#7d93b8" font-size="12">去重·同词留5条</text>
+
+    <line x1="480" y1="185" x2="510" y2="185" stroke="#3d5a8a" stroke-width="2"/>
+    <polygon points="510,179 522,185 510,191" fill="#3d5a8a"/>
+
+    <rect x="522" y="130" width="204" height="110" rx="12" fill="#1b2d4f" stroke="#31496f"/>
+    <text x="624" y="170" text-anchor="middle" fill="#e8eef7" font-size="17" font-weight="600">③ 转存</text>
+    <text x="624" y="198" text-anchor="middle" fill="#7d93b8" font-size="12">分批转到 /百度知道</text>
+    <text x="624" y="218" text-anchor="middle" fill="#7d93b8" font-size="12">生成自己的分享链接</text>
+
+    <line x1="726" y1="185" x2="756" y2="185" stroke="#3d5a8a" stroke-width="2"/>
+    <polygon points="756,179 768,185 756,191" fill="#3d5a8a"/>
+
+    <rect x="768" y="130" width="204" height="110" rx="12" fill="#1b2d4f" stroke="#31496f"/>
+    <text x="870" y="170" text-anchor="middle" fill="#e8eef7" font-size="17" font-weight="600">④ 问答表</text>
+    <text x="870" y="198" text-anchor="middle" fill="#7d93b8" font-size="12">10 种真人口气问句</text>
+    <text x="870" y="218" text-anchor="middle" fill="#7d93b8" font-size="12">三列 xlsx + SEO 埋词</text>
+
+    <line x1="972" y1="185" x2="1002" y2="185" stroke="#3d5a8a" stroke-width="2"/>
+    <polygon points="1002,179 1014,185 1002,191" fill="#3d5a8a"/>
+
+    <rect x="1014" y="130" width="156" height="110" rx="12" fill="#173d5c" stroke="#2b6a94"/>
+    <text x="1092" y="170" text-anchor="middle" fill="#e8eef7" font-size="17" font-weight="600">⑤ 上传</text>
+    <text x="1092" y="198" text-anchor="middle" fill="#8fb8d4" font-size="12">知道 Cookie</text>
+    <text x="1092" y="218" text-anchor="middle" fill="#8fb8d4" font-size="12">批量上传</text>
+  </g>
+
+  <!-- guards -->
+  <rect x="80" y="285" width="480" height="72" rx="10" fill="#12253f" stroke="#31496f"/>
+  <circle cx="106" cy="309" r="6" fill="#4ade80"/>
+  <text x="124" y="313" fill="#a8bcd8" font-size="13">同版本只答一次：指纹去重，防百度归并成"自己答多次"</text>
+  <text x="106" y="338" fill="#a8bcd8" font-size="13">转存集 = 上传集：只转要传的，不白占网盘空间</text>
+
+  <rect x="600" y="285" width="520" height="72" rx="10" fill="#12253f" stroke="#31496f"/>
+  <circle cx="626" cy="309" r="6" fill="#fbbf24"/>
+  <text x="644" y="313" fill="#a8bcd8" font-size="13">三类 Cookie 分工：网盘转存 / 知道上传 / 贴吧发帖，互不干扰</text>
+  <text x="626" y="338" fill="#a8bcd8" font-size="13">默认演练模式 + 每日额度封顶 + 高危词机审扫描</text>
+
+  <text x="600" y="384" text-anchor="middle" fill="#5c7396" font-size="12">单条失败跳过不中断 · 成功即落盘 · 某批超时只影响该批</text>
+</svg>
